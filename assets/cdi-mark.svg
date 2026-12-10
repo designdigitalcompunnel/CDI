@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 212" role="img" aria-labelledby="title">
+<title id="title">CDI mark</title>
+ <path d="M0 50A50 50 0 0 1 50 0H134Q142 0 142 8V88Q142 96 134 96H8Q0 96 0 88Z" fill="#16D7E1"/>
+ <circle cx="205" cy="48" r="47" fill="#FFD13E"/>
+ <rect x="0" y="114" width="96" height="98" rx="10" fill="#E80054"/>
+ <path d="M110 122Q110 114 118 114H244Q252 114 252 122V144C252 186 228 212 200 212H118Q110 212 110 204Z" fill="#5158FF"/>
+</svg>

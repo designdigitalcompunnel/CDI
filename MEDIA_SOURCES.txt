@@ -1,0 +1,43 @@
+CONSTRUCTIVE DIALOGUE INSTITUTE — WEBSITE MEDIA SOURCES
+
+Homepage hero image
+“Diverse Students Discussion Outdoors” — Yusuf Çelik / Pexels
+Original dimensions: 6720 × 4480. Pexels marks the photograph as free to use.
+Source: https://www.pexels.com/photo/diverse-students-discussion-outdoors-31367507/
+Delivered responsively from the Pexels CDN at 1200, 1800, 2400 and 3200 px widths.
+
+Other page images
+- index.html: A modern university campus courtyard framed by contemporary academic buildings. — Sayeed Chowdhury — https://www.pexels.com/photo/sunny-outdoor-campus-with-modern-architecture-39987462/
+- index.html: Three university students collaborate over a textbook in a library. — Ludovic Delot — https://www.pexels.com/photo/a-group-of-students-sitting-in-a-library-and-studying-16420457/
+- index.html: Students work together in a small classroom group discussion. — Pavel Danilyuk — https://www.pexels.com/photo/students-on-a-classroom-8423404/
+- index.html: A diverse group of professionals collaborates around a conference table. — Pavel Danilyuk — https://www.pexels.com/photo/people-having-a-conference-5520323/
+- index.html: A professional presents information to colleagues during a meeting. — RDNE Stock project — https://www.pexels.com/photo/professionals-in-a-business-meeting-7648042/
+- index.html: An educator leads a lesson with students in a classroom. — RDNE Stock project — https://www.pexels.com/photo/teacher-discussing-his-lesson-to-his-students-7092352/
+- index.html: Two students discuss coursework while walking across campus. — Zen Chung — https://www.pexels.com/photo/multiethnic-students-discussing-homework-in-campus-5538600/
+- index.html: Conference participants listen attentively to a speaker. — Matheus Bertelli — https://www.pexels.com/photo/engaged-audience-at-a-conference-talk-29284284/
+- index.html: Colleagues gather around a table to discuss shared institutional priorities. — Pavel Danilyuk — https://www.pexels.com/photo/multiracial-group-of-people-having-a-meeting-7869017/
+- index.html: A professor supports a student during a one-to-one learning session. — Yan Krukau — https://www.pexels.com/photo/professor-helping-student-at-university-8199146/
+- index.html: University students work together on a project outdoors. — George Pak — https://www.pexels.com/photo/a-group-of-students-studying-7972315/
+- index.html: Colleagues discuss ideas together in a modern office. — Alena Darmel — https://www.pexels.com/photo/a-people-talking-together-in-the-office-8134160/
+- index.html: A diverse group of university students exchange ideas around a table in a library. — Kampus Production — https://www.pexels.com/photo/multiethnic-students-doing-research-together-in-library-5940844/ (Pexels free-use photo; original dimensions 4026 × 2684; delivered responsively from the Pexels CDN).
+- index.html: Students walk along a pathway outside a university building. — Miguel Andres Parra — https://www.pexels.com/photo/group-of-students-on-the-walkway-in-front-of-the-university-building-17893014/
+- higher-education.html: People walk through the modern architecture of a university building. — Andrea De Santis — https://www.pexels.com/photo/people-walking-inside-a-university-8651558/
+- higher-education.html: University community members listen to a speaker during a campus session. — Werner Pfennig — https://www.pexels.com/photo/a-group-of-people-sitting-near-the-wooden-table-while-listening-to-the-speaker-6949932/
+- higher-education.html: A diverse group of college students shares ideas during a study session. — Ivan S — https://www.pexels.com/photo/group-of-people-studying-together-5676744/
+- higher-education.html: Students take notes and listen during a higher education seminar. — MBA Classroom — https://www.pexels.com/photo/engaged-students-in-a-seminar-setting-34947115/
+- higher-education.html: Two university students collaborate on an assignment on campus steps. — Charlotte May — https://www.pexels.com/photo/concentrated-students-doing-assignment-together-5965687/
+- higher-education.html: Senior university and organizational leaders take part in a focused discussion around a conference table. — Vlada Karpovich — https://www.pexels.com/photo/elderly-people-by-conference-table-in-office-7433849/ (Pexels; free-use photo, 6648 × 4432 source dimensions).
+- higher-education.html: A diverse team collaborates around a table in a modern office. — Matheus Bertelli — https://www.pexels.com/photo/diverse-team-meeting-in-modern-office-space-29267520/
+- higher-education.html: A student researches academic books in a university library. — Jatin Chaudhary — https://www.pexels.com/photo/male-student-searching-books-in-university-library-32662455/
+- higher-education.html: A team collaborates during a meeting, sharing ideas and planning together. — Mikhail Nilov — https://www.pexels.com/photo/business-people-in-a-meeting-9301291/
+- higher-education.html: A hand reaches for a book on a library shelf. — Yaroslav Shuraev — https://www.pexels.com/photo/books-in-a-bookshelf-9489905/
+- higher-education.html: A team works through a collaborative planning session using sticky notes. — Kampus Production — https://www.pexels.com/photo/a-group-of-business-people-in-a-meeting-8636606/
+
+Pexels license information: https://www.pexels.com/license/
+
+All clickable navigation and CTA destinations are internal to index.html and higher-education.html.
+No clickable link sends visitors to CDI’s existing public website or its existing learning portal.
+The homepage hero is a static still image; the unused video asset has been removed.
+Stock photos are illustrative and should not be presented as actual CDI events, staff, or partner campuses.
+
+Image delivery optimization: Pexels images use responsive 640/960/1360px candidates for content images and 960/1440/1920px for the homepage hero. Below-the-fold images are lazy-loaded and asynchronously decoded.
