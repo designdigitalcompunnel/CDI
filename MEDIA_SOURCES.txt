@@ -41,3 +41,19 @@ The homepage hero is a static still image; the unused video asset has been remov
 Stock photos are illustrative and should not be presented as actual CDI events, staff, or partner campuses.
 
 Image delivery optimization: Pexels images use responsive 640/960/1360px candidates for content images and 960/1440/1920px for the homepage hero. Below-the-fold images are lazy-loaded and asynchronously decoded.
+
+
+HOMEPAGE HERO IMAGE (UPDATED)
+- The homepage hero now uses an AI-extended adaptation based on the Adobe Stock image supplied by the client in this conversation.
+- The generated extension adds wide campus-background negative space on the left while retaining the student subject on the right.
+- Responsive local WebP derivatives are stored in assets/homepage-hero-student-900.webp, homepage-hero-student-1360.webp, and homepage-hero-student-1672.webp.
+- The client is responsible for ensuring that the supplied Adobe Stock source image is licensed for the intended website use.
+
+
+Higher Education hero
+- Asset: assets/higher-education-hero-*.webp
+- Source: Image supplied by the user (AdobeStock_567194097.jpeg).
+- Responsive derivatives generated locally from the supplied image; original proportions preserved.
+
+Homepage Curiosity card
+- Existing image retained; only its object-position was adjusted to shift the photograph upward within the card.

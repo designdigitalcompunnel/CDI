@@ -36,4 +36,13 @@ IMAGE PERFORMANCE NOTES
 - Images require an internet connection because the free Pexels source files are delivered from Pexels CDN.
 Latest refinement: restored inset spacing and rounded corners on the campus partnership feature cards, with responsive tablet/mobile spacing.
 
-Homepage hero overlay: a subtle single black linear gradient (darker on the left behind the headline and copy, clear on the right). On mobile it is a light vertical black gradient. The navy overlay is removed from the homepage hero only.
+
+HOMEPAGE HERO IMAGE
+The homepage hero uses a locally stored, AI-extended adaptation of the Adobe Stock image supplied by the client. The extension provides extra open space on the left for the hero copy. On desktop the image anchors to the top-right so the student's head remains visible; on screens up to 900px the full 16:9 image is shown above the text to avoid cropping the subject. Confirm that the supplied stock image license permits your intended use.
+
+
+Curiosity image framing update: the library photo now uses a 3:2 frame on desktop to preserve its full top and bottom edges. On small screens it uses a 4:3 frame, which keeps the full vertical content (heads and lower edge) and trims only the far left/right edges.
+
+Latest refinement: Higher Education hero colors are explicitly matched to the homepage (white, pale lavender, soft white, and CDI yellow). The space above the Curiosity image card is reduced by 50% while preserving the full image framing.
+
+Update: The homepage Curiosity card is half its previous height (400px desktop, 325px tablet, 8:3 mobile), which frees space below it. Higher Education feature summaries and titles use the homepage body and heading navy.

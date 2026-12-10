@@ -668,3 +668,185 @@ img.apf-research-film {
       rgba(0,0,0,.20) 100%) !important;
   }
 }
+
+
+/* Homepage hero: use the supplied student photo with AI-extended left-side negative space.
+   Desktop keeps the subject's head safe at the top/right; tablet/mobile show the entire image
+   above the copy so responsive crops never cut off the student's head. */
+#hero.hero.slide {
+  position: relative !important;
+  isolation: isolate !important;
+  overflow: hidden !important;
+  background: #26334A !important;
+}
+#hero img.hero-still {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: right top !important;
+  filter: saturate(1.08) contrast(1.025) brightness(1.015) !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+}
+#hero.hero.slide::before { display: none !important; }
+#hero.hero.slide::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+  background: linear-gradient(96deg,
+    rgba(0,0,0,.66) 0%,
+    rgba(0,0,0,.48) 34%,
+    rgba(0,0,0,.20) 64%,
+    rgba(0,0,0,.025) 100%) !important;
+  opacity: 1 !important;
+}
+#hero.hero.slide > .container { position: relative !important; z-index: 2 !important; }
+@media (max-width: 900px) {
+  #hero.hero.slide {
+    padding-top: calc(56.25vw + 28px) !important;
+    padding-bottom: 68px !important;
+    background: #26334A !important;
+  }
+  #hero img.hero-still {
+    top: 0 !important; left: 0 !important; right: 0 !important; bottom: auto !important;
+    width: 100% !important; height: 56.25vw !important; max-height: 430px !important;
+    object-fit: contain !important; object-position: center top !important;
+    background: #BBD9EF !important;
+  }
+  #hero.hero.slide::after {
+    background: linear-gradient(180deg, rgba(0,0,0,.035) 0%, rgba(0,0,0,0) 100%) !important;
+  }
+  #hero.hero.slide > .container { padding-top: 0 !important; }
+}
+@media (max-width: 640px) {
+  #hero.hero.slide { padding-top: calc(56.25vw + 22px) !important; padding-bottom: 54px !important; }
+  #hero .hero-actions { gap: 12px !important; }
+}
+
+/* Homepage hero readability: dark CDI navy text over the light, AI-extended campus image.
+   This avoids relying on a heavy overlay and keeps body copy above WCAG AA contrast. */
+#hero.hero.slide .eyebrow,
+#hero.hero.slide h1.display,
+#hero.hero.slide h1.display em,
+#hero.hero.slide .lead {
+  color: #18233D !important;
+  text-shadow: none !important;
+}
+#hero.hero.slide .hero-actions .btn-ghost {
+  color: #18233D !important;
+  border-color: rgba(24, 35, 61, .72) !important;
+  background: rgba(255, 255, 255, .26) !important;
+  text-shadow: none !important;
+}
+#hero.hero.slide .hero-actions .btn-ghost:hover {
+  color: #FFFFFF !important;
+  background: #18233D !important;
+  border-color: #18233D !important;
+}
+
+/* Higher Education hero text: same dark navy as the homepage hero. */
+section.rr-hero .eyebrow,
+section.rr-hero h1.display,
+section.rr-hero h1.display em,
+section.rr-hero .lead {
+  color: #18233D !important;
+  text-shadow: none !important;
+}
+section.rr-hero .hero-actions .btn-ghost {
+  color: #18233D !important;
+  border-color: rgba(24, 35, 61, .72) !important;
+  background: rgba(255, 255, 255, .26) !important;
+  text-shadow: none !important;
+}
+section.rr-hero .rr-crumbs,
+section.rr-hero .rr-crumbs a,
+section.rr-hero .rr-crumbs [aria-current="page"] {
+  color: #18233D !important;
+}
+section.rr-hero .rr-crumbs li + li::before {
+  color: #4A5180 !important;
+}
+section.rr-hero .hero-actions .btn-ghost:hover {
+  color: #FFFFFF !important;
+  background: #18233D !important;
+  border-color: #18233D !important;
+}
+
+
+/* Higher Education hero: preserve both student heads at desktop/tablet sizes. */
+.rr-hero img.apf-research-film {
+  object-fit: cover !important;
+  object-position: 100% 0% !important;
+  filter: saturate(1.14) contrast(1.035) brightness(1.02) !important;
+}
+/* On narrow screens, show the complete wide photo above the hero copy.
+   This avoids cropping either student's head and keeps text on a solid navy panel. */
+@media (max-width: 720px) {
+  .rr-hero {
+    padding: 0 0 56px !important;
+    background: #343C6F !important;
+  }
+  .rr-hero img.apf-research-film {
+    position: relative !important;
+    inset: auto !important;
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 7 !important;
+    object-fit: contain !important;
+    object-position: center top !important;
+    background: #EAF1F7 !important;
+  }
+  .rr-hero::before, .rr-hero::after { display: none !important; }
+  .rr-hero .container {
+    position: relative !important;
+    z-index: 2 !important;
+    padding-top: 28px !important;
+  }
+}
+/* Curiosity card: show the full library photograph, preserving heads and the lower edge.
+   The source photo is 3:2. Match that ratio on desktop to avoid vertical cropping;
+   on mobile use a taller 4:3 frame, which only trims the far left/right edges. */
+.comm-loop {
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: 3 / 2 !important;
+}
+.comm-loop .loop-video {
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+}
+@media (max-width: 640px) {
+  .comm-loop {
+    height: auto !important;
+    aspect-ratio: 4 / 3 !important;
+  }
+  .comm-loop .loop-video {
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+}
+
+/* ---------------------------------------------------------------
+   Homepage Curiosity card: half its previous height (800 / 650 / 269 px -> 400 / 325 / 134 px)
+   so the space below it can make room for the connection section.
+   --------------------------------------------------------------- */
+#about .comm-loop { aspect-ratio: auto !important; height: 400px !important; }
+@media (max-width: 1024px) { #about .comm-loop { height: 325px !important; } }
+@media (max-width: 640px) { #about .comm-loop { aspect-ratio: 8 / 3 !important; height: auto !important; } }
+
+/* ---------------------------------------------------------------
+   Higher Education text colours follow the homepage palette:
+   feature summaries use body navy and feature titles use the heading navy.
+   --------------------------------------------------------------- */
+.rr-featured .rr-feature-summary { color: #2E3461 !important; }
+.rr-featured .rr-feature-title { color: #343C6F !important; }

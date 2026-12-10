@@ -1458,10 +1458,10 @@ footer > .container { position: relative !important; z-index: 1 !important; }
 </header>
 <main id="main" tabindex="-1">
 <section aria-labelledby="rr-hero-title" class="rr-hero" id="research-top">
-<img alt="People walk through the modern architecture of a university building." class="apf-research-film" data-photo-credit="Andrea De Santis" data-photo-source="https://www.pexels.com/photo/people-walking-inside-a-university-8651558/" decoding="async" fetchpriority="low" loading="lazy" sizes="100vw" src="https://images.pexels.com/photos/8651558/pexels-photo-8651558.jpeg?auto=format%2Ccompress&amp;cs=tinysrgb&amp;w=1360&amp;q=80" srcset="https://images.pexels.com/photos/8651558/pexels-photo-8651558.jpeg?auto=format%2Ccompress&amp;cs=tinysrgb&amp;w=640&amp;q=80 640w, https://images.pexels.com/photos/8651558/pexels-photo-8651558.jpeg?auto=format%2Ccompress&amp;cs=tinysrgb&amp;w=960&amp;q=80 960w, https://images.pexels.com/photos/8651558/pexels-photo-8651558.jpeg?auto=format%2Ccompress&amp;cs=tinysrgb&amp;w=1360&amp;q=80 1360w"/>
+<img alt="Two college students learning together on campus, with open space on the left for the page introduction." class="apf-research-film" decoding="async" fetchpriority="high" loading="eager" sizes="100vw" src="assets/higher-education-hero-1360.webp" srcset="assets/higher-education-hero-640.webp 640w, assets/higher-education-hero-960.webp 960w, assets/higher-education-hero-1360.webp 1360w, assets/higher-education-hero-1720.webp 1720w, assets/higher-education-hero-2048.webp 2048w"/>
 <div class="container">
 <nav aria-label="Breadcrumb" class="rr-crumbs"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Higher Education</li></ol></nav>
-<h1 class="display" id="rr-hero-title">Higher <em>Education.</em></h1>
+<h1 class="display" id="rr-hero-title">Higher<br/><em>Education.</em></h1>
 <p class="lead">Build a campus culture where students, faculty, staff, and leaders can engage with different perspectives and work through challenging conversations.</p>
 <form action="#library" class="rr-search" id="hero-search" method="get" role="search">
 <label class="sr-only" for="hero-q">Search campus programs and resources</label>
@@ -1779,5 +1779,132 @@ footer > .container { position: relative !important; z-index: 1 !important; }
 
 })();
 </script>
-<script defer="" src="site.js"></script></body>
+<script defer="" src="site.js"></script>
+<style id="cdi-higher-ed-hero-alignment-2026">
+/* Match the homepage's CDI typography and restrained navy gradient while keeping all copy in the clear left-side area. */
+.rr-hero {
+  position: relative !important;
+  isolation: isolate !important;
+  overflow: hidden !important;
+  background: #252B63 !important;
+}
+.rr-hero .apf-research-film {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  object-fit: cover !important;
+  object-position: 50% 0% !important;
+  transform: none !important;
+  filter: saturate(1.14) contrast(1.04) brightness(1.03) !important;
+  z-index: 0 !important;
+}
+/* Same navy-family gradient used by the homepage hero. */
+.rr-hero::before { display: none !important; }
+.rr-hero::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+  background: linear-gradient(98deg,
+    rgba(37,43,99,.48) 0%,
+    rgba(37,43,99,.34) 34%,
+    rgba(37,43,99,.15) 70%,
+    rgba(37,43,99,.04) 100%) !important;
+}
+.rr-hero .container {
+  position: relative !important;
+  z-index: 2 !important;
+  max-width: 1440px !important;
+}
+/* Reuse the homepage's Plus Jakarta Sans display treatment. */
+.rr-hero h1.display {
+  font-family: 'Plus Jakarta Sans','Archivo','Inter',ui-sans-serif,system-ui,sans-serif !important;
+  font-style: normal !important;
+  font-weight: 800 !important;
+  font-size: clamp(46px,4.25vw,68px) !important;
+  line-height: 1.04 !important;
+  letter-spacing: -.052em !important;
+  text-transform: uppercase !important;
+  max-width: 560px !important;
+  text-wrap: balance !important;
+  color: #FFFFFF !important;
+  text-shadow: 0 2px 18px rgba(0,0,0,.42) !important;
+}
+.rr-hero h1.display em {
+  color: #E8EBFF !important;
+  font-family: inherit !important;
+  font-style: normal !important;
+  font-weight: 800 !important;
+}
+.rr-hero .eyebrow {
+  color: #FFD13E !important;
+  font-family: 'Plus Jakarta Sans','Archivo','Inter',ui-sans-serif,system-ui,sans-serif !important;
+  letter-spacing: .16em !important;
+  font-weight: 750 !important;
+}
+.rr-hero .lead {
+  color: #F3F5FD !important;
+  max-width: 560px !important;
+  font-size: clamp(18px,1.55vw,21px) !important;
+  line-height: 1.55 !important;
+  text-shadow: 0 2px 16px rgba(0,0,0,.45) !important;
+}
+.rr-hero .rr-search { max-width: 560px !important; }
+
+/* Tablet: keep the content column narrow enough to stay clear of faces. */
+@media (min-width: 721px) and (max-width: 1100px) {
+  .rr-hero h1.display { max-width: 48vw !important; font-size: clamp(42px,5.2vw,58px) !important; }
+  .rr-hero .lead, .rr-hero .rr-search { max-width: 48vw !important; }
+  .rr-hero .apf-research-film { object-position: 50% 0% !important; }
+}
+
+/* Mobile: show the full panoramic photograph above the copy so neither student's head is cropped or covered. */
+@media (max-width: 720px) {
+  .rr-hero {
+    padding: 0 0 42px !important;
+    background: #252B63 !important;
+  }
+  .rr-hero .apf-research-film {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1828 / 685 !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    transform: none !important;
+  }
+  .rr-hero::after {
+    background: linear-gradient(180deg, rgba(37,43,99,.02) 0%, rgba(37,43,99,.12) 100%) !important;
+  }
+  .rr-hero .container {
+    padding: 28px 22px 0 !important;
+    max-width: 100% !important;
+  }
+  .rr-hero h1.display {
+    max-width: 100% !important;
+    font-size: clamp(42px,10vw,58px) !important;
+    line-height: 1.02 !important;
+  }
+  .rr-hero .lead, .rr-hero .rr-search { max-width: 100% !important; }
+  .rr-hero .lead { font-size: 18px !important; }
+}
+</style>
+
+
+<style id="cdi-higher-education-homepage-color-match">
+/* Match the homepage hero color system exactly. */
+.rr-hero h1.display { color: #FFFFFF !important; }
+.rr-hero h1.display em { color: #E8EBFF !important; }
+.rr-hero .lead { color: #F3F5FD !important; }
+.rr-hero .eyebrow { color: #FFD13E !important; }
+.rr-hero .rr-crumbs, .rr-hero .rr-crumbs a { color: #FFFFFF !important; }
+.rr-hero .rr-crumbs [aria-current="page"] { color: #E8EBFF !important; }
+</style>
+
+</body>
 </html>

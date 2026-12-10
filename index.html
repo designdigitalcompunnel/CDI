@@ -1384,27 +1384,27 @@ footer > .container { position: relative !important; z-index: 1 !important; }
 }
 </style>
 <link href="assets/cdi-mark.svg" rel="icon" type="image/svg+xml"/><link href="brand.css" rel="stylesheet"/>
-<style id="cdi-hero-gradient-black-subtle-v3">
-/* Subtle black linear gradient: darker behind the headline and copy on the left, photo clear on the right. */
+<style id="cdi-hero-gradient-balanced-v2">
+/* Keep a visible, subtle CDI-navy overlay: readable text on the left, clear photo on the right.
+   Disable the older underlay so stacked gradients cannot make opacity unpredictable. */
 #hero.hero.slide::before {
   background: transparent !important;
   opacity: 0 !important;
 }
 #hero.hero.slide::after {
-  background: linear-gradient(90deg,
-    rgba(0,0,0,.76) 0%,
-    rgba(0,0,0,.64) 32%,
-    rgba(0,0,0,.42) 56%,
-    rgba(0,0,0,.12) 80%,
-    rgba(0,0,0,0) 100%) !important;
+  background: linear-gradient(98deg,
+    rgba(37,43,99,.48) 0%,
+    rgba(37,43,99,.34) 34%,
+    rgba(37,43,99,.15) 70%,
+    rgba(37,43,99,.04) 100%) !important;
   opacity: 1 !important;
 }
 @media (max-width: 720px) {
   #hero.hero.slide::after {
     background: linear-gradient(180deg,
-      rgba(0,0,0,.74) 0%,
-      rgba(0,0,0,.62) 55%,
-      rgba(0,0,0,.66) 100%) !important;
+      rgba(37,43,99,.44) 0%,
+      rgba(37,43,99,.40) 56%,
+      rgba(37,43,99,.30) 100%) !important;
   }
 }
 </style>
@@ -1447,7 +1447,7 @@ footer > .container { position: relative !important; z-index: 1 !important; }
 </header>
 <main id="top" tabindex="-1">
 <div class="hero-wrap">
-<section aria-labelledby="hero-title" class="hero slide hero-navy" id="hero"><img alt="Three university students engaged in an open conversation on campus stairs." class="hero-video apf-hero-film hero-still" data-photo-credit="Yusuf Çelik / Pexels" data-photo-source="https://www.pexels.com/photo/diverse-students-discussion-outdoors-31367507/" decoding="async" fetchpriority="high" loading="eager" sizes="100vw" src="https://images.pexels.com/photos/31367507/pexels-photo-31367507.jpeg?auto=format%2Ccompress&amp;cs=tinysrgb&amp;w=1920&amp;q=80" srcset="https://images.pexels.com/photos/31367507/pexels-photo-31367507.jpeg?auto=format%2Ccompress&amp;cs=tinysrgb&amp;w=960&amp;q=80 960w, https://images.pexels.com/photos/31367507/pexels-photo-31367507.jpeg?auto=format%2Ccompress&amp;cs=tinysrgb&amp;w=1440&amp;q=80 1440w, https://images.pexels.com/photos/31367507/pexels-photo-31367507.jpeg?auto=format%2Ccompress&amp;cs=tinysrgb&amp;w=1920&amp;q=80 1920w"/>
+<section aria-labelledby="hero-title" class="hero slide hero-navy" id="hero"><img alt="Smiling university student holding a notebook on campus, positioned on the right with open space on the left." class="hero-video apf-hero-film hero-still" decoding="async" fetchpriority="high" loading="eager" sizes="100vw" src="assets/homepage-hero-student-1672.webp" srcset="assets/homepage-hero-student-900.webp 900w, assets/homepage-hero-student-1360.webp 1360w, assets/homepage-hero-student-1672.webp 1672w"/>
 <div class="container">
 <span class="eyebrow">RESEARCH-BACKED CAMPUS SOLUTIONS</span>
 <h1 class="display slide-heading" id="hero-title"><span class="hl">Build a Culture</span><span class="hl"><em>of Dialogue.</em></span></h1>
@@ -1920,4 +1920,12 @@ footer > .container { position: relative !important; z-index: 1 !important; }
 .hero .apf-hero-film { object-position: 100% 20% !important; }
 @media (max-width: 640px) { .hero .apf-hero-film { object-position: 100% 20% !important; } }
 </style>
+
+<style id="cdi-curiosity-section-spacing-adjustment">
+/* Reduce the space above the Curiosity image card by half without cropping the photo. */
+#about .mission-top { margin-bottom: 36px !important; }
+#about .comm-loop { margin-top: 0 !important; }
+@media (max-width: 640px) { #about .mission-top { margin-bottom: 28px !important; } }
+</style>
+
 </body></html>
