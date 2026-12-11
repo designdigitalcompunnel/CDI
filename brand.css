@@ -699,10 +699,10 @@ img.apf-research-film {
   z-index: 1 !important;
   pointer-events: none !important;
   background: linear-gradient(96deg,
-    rgba(0,0,0,.66) 0%,
-    rgba(0,0,0,.48) 34%,
-    rgba(0,0,0,.20) 64%,
-    rgba(0,0,0,.025) 100%) !important;
+    rgba(255,255,255,.90) 0%,
+    rgba(255,255,255,.72) 34%,
+    rgba(255,255,255,.30) 64%,
+    rgba(255,255,255,0) 100%) !important;
   opacity: 1 !important;
 }
 #hero.hero.slide > .container { position: relative !important; z-index: 2 !important; }
