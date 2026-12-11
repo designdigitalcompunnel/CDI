@@ -121,7 +121,7 @@ accRows.forEach((row, index) => {
   });
 });
 
-/* Footer wordmark: scale "INSTITUTE" so it spans the full content width of the footer. */
+/* Footer wordmark: scale the footer wordmark so it spans the full content width of the footer. */
 const footerWordmark = document.querySelector('.footer-wordmark');
 if (footerWordmark) {
   const wordLabel = footerWordmark.querySelector('span');
